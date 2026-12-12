@@ -29,5 +29,11 @@
     "url": "https://github.com/premsagar4us/clawbird",
     "description": "An AI-native browser automation framework tailored for OpenClaw, LangChain, and AI agents, enabling automated workflows like job applications and web scraping.",
     "category": "developer-tools"
+  },
+  {
+    "name": "Orkas",
+    "url": "https://orkas.ai/?lang=en&source=gh_aimarshallnav",
+    "description": "Open-source desktop workspace that runs supported coding agents with shared project context.",
+    "category": "developer-tools"
   }
 ]
